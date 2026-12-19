@@ -14,7 +14,7 @@ An end-to-end data analytics project analyzing e-commerce customer segments, sal
 * **Actionable Outcome:** Flagged high-churn-risk customers to support targeted retention campaigns.
 
 ## Dashboard Preview
-![Dashboard Preview](dashboard/dashboard_screenshot.png)
+![Dashboard Preview](E-Commerce%20Customer%20Segmentation%20%26%20Revenue%20Overview%20Dashboard.jpg)
 
 ## Repository Structure
 * `dashboard/` – Power BI (`.pbix`) file and dashboard screenshots
